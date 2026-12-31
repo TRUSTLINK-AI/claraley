@@ -1,0 +1,10 @@
+{
+  "name": "claraley",
+  "version": "2026.12.6",
+  "description": "Deterministic labor law, payroll-tax, severance/finiquito, fines, and procedural deadlines across Peru, Spain (BOE), Colombia, Chile, and Mexico via remote Streamable HTTP MCP.",
+  "mcpServers": {
+    "claraley": {
+      "httpUrl": "https://claraley.pe/mcp/free"
+    }
+  }
+}
