@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="ClaraLey">
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="#0F172A"/>
+  <rect x="28" y="28" width="200" height="200" rx="40" fill="none" stroke="#38BDF8" stroke-width="6"/>
+  <path d="M128 62v132M88 86h80M72 86l-16 40a20 20 0 0 0 40 0L80 86m96 0l-16 40a20 20 0 0 0 40 0l-16-40M98 194h60" fill="none" stroke="#F8FAFC" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="62" r="9" fill="#38BDF8"/>
+</svg>

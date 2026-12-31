@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "claraley",
+  "displayName": "ClaraLey — Labor, Payroll & Social Security Law (PE · ES · CO · CL · MX)",
+  "version": "2026.12.6",
+  "description": "Deterministic labor law, payroll-tax, severance/finiquito, fines, and procedural deadlines for Peru (SUNAT/SUNAFIL), Spain (BOE/TGSS), Colombia (CST/PILA), Chile (DT/UF), and Mexico (LFT/IMSS). Replaces web scraping with SHA-256 verified statutes and saves ~95% context tokens.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://claraley.pe",
+  "repository": "https://github.com/TRUSTLINK-AI/claraley",
+  "author": {
+    "name": "TRUSTLINK",
+    "url": "https://claraley.pe"
+  },
+  "suggestedPrompts": [
+    "Busca y verifica con SHA-256 la normativa vigente sobre indemnización por despido en España (ET art. 56) o Perú (D.S. 003-97-TR)",
+    "Consulta los parámetros laborales oficiales vigentes (UIT/RMV en Perú, SMI en España, SMLMV en Colombia, UF en Chile o UMA/SMG en México)",
+    "Activa una prueba empresarial B2B gratuita de 30 días en ClaraLey para calcular liquidaciones, finiquitos, impuestos de nómina y multas laborales"
+  ]
+}

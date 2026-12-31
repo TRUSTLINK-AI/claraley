@@ -1,0 +1,24 @@
+{
+  "name": "claraley",
+  "version": "2026.12.6",
+  "description": "Deterministic labor law, payroll-tax, severance/finiquito, fines, and procedural deadlines across Peru, Spain (BOE), Colombia, Chile, and Mexico via remote Streamable HTTP MCP with SHA-256 verified statutes.",
+  "author": {
+    "name": "TRUSTLINK",
+    "url": "https://claraley.pe"
+  },
+  "homepage": "https://claraley.pe",
+  "repository": "https://github.com/TRUSTLINK-AI/claraley",
+  "privacyPolicyUrl": "https://claraley.pe/es/privacidad-rgpd",
+  "license": "MIT",
+  "keywords": [
+    "labor-law",
+    "payroll",
+    "social-security",
+    "peru",
+    "spain",
+    "colombia",
+    "chile",
+    "mexico",
+    "mcp"
+  ]
+}

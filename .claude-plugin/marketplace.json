@@ -1,0 +1,15 @@
+{
+  "name": "claraley-marketplace",
+  "description": "Official ClaraLey multi-jurisdiction labor law, payroll-tax, and social-security plugin marketplace (Peru, Spain BOE, Colombia, Chile, and Mexico).",
+  "owner": {
+    "name": "TRUSTLINK",
+    "url": "https://claraley.pe"
+  },
+  "plugins": [
+    {
+      "name": "claraley",
+      "source": "./",
+      "description": "Deterministic labor law, payroll-tax, severance/finiquito, fines, and procedural deadlines across Peru, Spain (BOE), Colombia, Chile, and Mexico via remote Streamable HTTP MCP."
+    }
+  ]
+}
